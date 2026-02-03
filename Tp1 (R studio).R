@@ -92,7 +92,7 @@ dfAnime <- dfAnime[ , c("Title","Score","Vote","Ranked")]
 dfManga <- dfManga[ , c("Title","Score","Vote","Ranked")]
 #Q2
 dfAnime$Type <- "Anime"
-dfManga$Type <- "Manga
+dfManga$Type <- "Manga"
 #Q3
 dfConcat <- rbind(dfManga,dfAnime)
 View(dfConcat)
